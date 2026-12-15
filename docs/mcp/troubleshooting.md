@@ -20,7 +20,7 @@ This guide resolves common connection issues, environment configuration problems
      "mcpServers": {
        "cotbias": {
          "command": "/opt/homebrew/bin/uvx",
-         "args": ["cotbias[mcp]", "cotbias-mcp"],
+         "args": ["--from", "cotbias[mcp]", "cotbias-mcp"],
          "env": {
            "COT_API_KEY": "cot_live_..."
          }
@@ -55,7 +55,7 @@ To test the MCP server in isolation without launching Claude or Cursor:
 
 ```bash
 export COT_API_KEY="cot_live_your_actual_key"
-npx @modelcontextprotocol/inspector uvx "cotbias[mcp]" cotbias-mcp
+npx @modelcontextprotocol/inspector uvx --from "cotbias[mcp]" cotbias-mcp
 ```
 
 This launches a local web UI where you can test tool execution, review parameter schemas, and inspect raw JSON payloads.

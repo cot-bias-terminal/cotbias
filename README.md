@@ -37,7 +37,7 @@ Connect your Quant API key directly into Claude Desktop or Cursor IDE:
   "mcpServers": {
     "cotbias": {
       "command": "uvx",
-      "args": ["cotbias[mcp]", "cotbias-mcp"],
+      "args": ["--from", "cotbias[mcp]", "cotbias-mcp"],
       "env": {
         "COT_API_KEY": "cot_live_YOUR_ACTUAL_API_KEY"
       }

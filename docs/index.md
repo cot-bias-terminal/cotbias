@@ -46,7 +46,7 @@ print(history[["report_date", "non_comm_net", "cot_index_52w"]].tail())
 ## 🚀 Key Features
 
 === "🤖 MCP Server for AI Agents"
-    Run `cotbias-mcp` or `uvx "cotbias[mcp]" cotbias-mcp` to connect institutional COT positioning directly into Claude Desktop, Cursor IDE, or Cline. Tools include automatic 5-minute / 1-hour in-memory response caching to conserve API quota and reduce latency.
+    Run `cotbias-mcp` or `uvx --from "cotbias[mcp]" cotbias-mcp` to connect institutional COT positioning directly into Claude Desktop, Cursor IDE, or Cline. Tools include automatic 5-minute / 1-hour in-memory response caching to conserve API quota and reduce latency.
 
 === "📈 Multi-Report Timeseries"
     Query Legacy, Disaggregated, Financial Traders (TFF), and Commodity Index (CIT) reports up to 156 weeks back. Access normalized positioning indices, 3-year rolling Z-scores, concentration ratios, and hedging pressure.

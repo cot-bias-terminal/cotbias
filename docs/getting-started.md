@@ -34,7 +34,7 @@ Choose the installation option that best fits your workflow:
     ```bash
     uv add cotbias
     # Or run the MCP server on-demand without installing into your local virtualenv:
-    uvx "cotbias[mcp]" cotbias-mcp
+    uvx --from "cotbias[mcp]" cotbias-mcp
     ```
 
 ---

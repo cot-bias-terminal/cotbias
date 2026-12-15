@@ -6,7 +6,7 @@ The **COT Bias MCP Server** incorporates a built-in, thread-safe in-memory Time-
 
 ## 🎯 Why Caching Matters for AI Agents
 
-CFTC Commitment of Traders reports are published **once per week** (typically Friday afternoons at 3:30 PM Eastern Time). 
+CFTC Commitment of Traders reports are published **once per week** (typically Friday afternoons at 3:30 PM Eastern Time).
 
 When you converse with an AI agent (such as Claude Desktop or Cursor), the model often queries the same asset multiple times across a conversational turn (e.g. asking for an overview, then asking about momentum, then asking for a trading idea).
 
@@ -49,7 +49,7 @@ If you are developing or testing and require every call to query the live backen
 
 === "Via CLI Argument"
     ```bash
-    uvx "cotbias[mcp]" cotbias-mcp --no-cache
+    uvx --from "cotbias[mcp]" cotbias-mcp --no-cache
     ```
 
 === "In MCP Client Config"
@@ -58,7 +58,7 @@ If you are developing or testing and require every call to query the live backen
       "mcpServers": {
         "cotbias": {
           "command": "uvx",
-          "args": ["cotbias[mcp]", "cotbias-mcp", "--no-cache"],
+          "args": ["--from", "cotbias[mcp]", "cotbias-mcp", "--no-cache"],
           "env": {
             "COT_API_KEY": "cot_live_..."
           }

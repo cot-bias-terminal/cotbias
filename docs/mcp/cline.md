@@ -34,6 +34,7 @@ mcpServers:
     type: stdio
     command: uvx
     args:
+      - "--from"
       - "cotbias[mcp]"
       - "cotbias-mcp"
     env:
@@ -45,6 +46,6 @@ mcpServers:
 ## ⚠️ Note on Hosted Web Clients (ChatGPT, Gemini)
 
 !!! warning "Local Stdio vs Hosted Remote Server"
-    Web-based LLM interfaces such as **ChatGPT** (OpenAI) and **Gemini Web** do not currently support local `stdio` subprocess execution on your desktop machine. 
+    Web-based LLM interfaces such as **ChatGPT** (OpenAI) and **Gemini Web** do not currently support local `stdio` subprocess execution on your desktop machine.
 
     They require a public, hosted HTTPS remote server with OAuth2 authentication. A hosted remote MCP endpoint for web-based AI clients is on the product roadmap for a future release. For now, use `cotbias-mcp` with desktop agents (**Claude Desktop**, **Cursor**, **Cline**, **Windsurf**).

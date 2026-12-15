@@ -3,6 +3,7 @@
     "cotbias": {
       "command": "uvx",
       "args": [
+        "--from",
         "cotbias[mcp]",
         "cotbias-mcp"
       ],
